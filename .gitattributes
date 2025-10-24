@@ -1,0 +1,4 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+./stage5/DEEP_LEARNNING/day10[[:space:]]光学字符识别及人脸检测与人脸识别/facenet_distance/model_check_point/model-20170512-110547.ckpt-250000.data-00000-of-00001 filter=lfs diff=lfs merge=lfs -text
+./stage5/DEEP_LEARNNING/day10[[:space:]]光学字符识别及人脸检测与人脸识别/facenet_distance/model_check_point/model-20170512-110547.ckpt-250000.data-00000-of-00001[[:space:]]./stage5/DEEP_LEARNNING/day13[[:space:]]Paddle模型部署及面试题讲解/tile_server/fruits.zip filter=lfs diff=lfs merge=lfs -text
+./stage5/DEEP_LEARNNING/day10[[:space:]]光学字符识别及人脸检测与人脸识别/facenet_distance/model_check_point/model-20170512-110547.ckpt-250000.data-00000-of-00001[[:space:]]./stage5/DEEP_LEARNNING/day13[[:space:]]Paddle模型部署及面试题讲解/tile_server/fruits.zip[[:space:]]*.zip filter=lfs diff=lfs merge=lfs -text
